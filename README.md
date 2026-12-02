@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 👋 Hi, I'm Muhammad Ashman Khan
@@ -29,6 +28,14 @@ I combine web development, design and artificial intelligence to build products 
 | 🎯 UI/UX Designing | Simple, friendly interfaces |
 | 🎨 Graphic Designing | Logos, social posts and branding |
 | 🔍 SEO Optimization | Rank higher and reach the right people |
+
+---
+
+## 🚀 Featured Project
+
+**[Markezo](https://ashmanyousufoffical-alt.github.io/Markezo/)** is an online bazaar that brings the local shops of Muzaffargarh onto one website. Each shop has its own store page, prices and location, and customers message the shop on WhatsApp. Built with Shahzaib Arshad Khagga.
+
+[![Markezo](https://img.shields.io/badge/Markezo-Visit%20Live%20Site-2fbf71?style=for-the-badge)](https://ashmanyousufoffical-alt.github.io/Markezo/)
 
 ---
 
